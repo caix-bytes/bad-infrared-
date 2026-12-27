@@ -9,4 +9,5 @@ App(
     fap_version="1.0",
     fap_author="caix-bytes",
     fap_description="Bad Usb + infrared = Bad infrared? Execute infrared command scripts for TVs.",
+    fap_file_assets="files",
 )
