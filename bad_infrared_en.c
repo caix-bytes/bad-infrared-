@@ -85,19 +85,18 @@ typedef struct {
 static const char* get_remote_path(TvType tv) {
     switch(tv) {
     case TvPhilips:
-        return "/ext/infrared/PhilipsTV.ir";
+        return APP_ASSETS_PATH("PhilipsTV.ir");
 
     case TvSamsung:
-        return "/ext/infrared/Samsung.ir";
+        return APP_ASSETS_PATH("Samsung.ir");
 
     case TvRoku:
-        return "/ext/infrared/Roku.ir";
+        return APP_ASSETS_PATH("Roku.ir");
 
     default:
         return NULL;
     }
 }
-
 
 // ==================================================
 // SCRIPT COMMAND MAPPING
